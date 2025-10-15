@@ -1,0 +1,122 @@
+[
+    {
+        "Bank": "American Express",
+        "Cardholder Name": "NITESH VYAS",
+        "Card Last 4 Digits": "1234",
+        "Billing Cycle": "01 Sep 2025 - 30 Sep 2025",
+        "Payment Due Date": "2025-10-20",
+        "Total Amount Due": 12345.67,
+        "Extraction Confidence": "\u2705",
+        "Filename": "american_express.pdf"
+    },
+    {
+        "Bank": "Axis Bank",
+        "Cardholder Name": "NITESH VYAS",
+        "Card Last 4 Digits": "1234",
+        "Billing Cycle": "01 Sep 2025 - 30 Sep 2025",
+        "Payment Due Date": "2025-10-20",
+        "Total Amount Due": 12345.67,
+        "Extraction Confidence": "\u2705",
+        "Filename": "axis_bank.pdf"
+    },
+    {
+        "Bank": "Axis Bank",
+        "Cardholder Name": null,
+        "Card Last 4 Digits": "9876",
+        "Billing Cycle": "05 Sep 2025 - 04 Oct 2025 Payment Due Date 25 Oct 2025",
+        "Payment Due Date": "2025-10-25",
+        "Total Amount Due": 5250.0,
+        "Extraction Confidence": "\u26a0\ufe0f 4/5 fields extracted",
+        "Filename": "Axis_complex_statement (1).pdf"
+    },
+    {
+        "Bank": "Axis Bank",
+        "Cardholder Name": null,
+        "Card Last 4 Digits": "9876",
+        "Billing Cycle": "05 Sep 2025 - 04 Oct 2025 Payment Due Date 25 Oct 2025",
+        "Payment Due Date": "2025-10-25",
+        "Total Amount Due": 5250.0,
+        "Extraction Confidence": "\u26a0\ufe0f 4/5 fields extracted",
+        "Filename": "Axis_complex_statement.pdf"
+    },
+    {
+        "Bank": "Axis Bank",
+        "Cardholder Name": null,
+        "Card Last 4 Digits": "9876",
+        "Billing Cycle": "01 Sep 2025 - 30 Sep 2025",
+        "Payment Due Date": "2025-10-25",
+        "Total Amount Due": 5250.0,
+        "Extraction Confidence": "\u26a0\ufe0f 4/5 fields extracted",
+        "Filename": "Axis_realistic_statement.pdf"
+    },
+    {
+        "Bank": "HDFC Bank",
+        "Cardholder Name": "NITESH VYAS",
+        "Card Last 4 Digits": "1234",
+        "Billing Cycle": "01 Sep 2025 - 30 Sep 2025",
+        "Payment Due Date": "2025-10-20",
+        "Total Amount Due": 12345.67,
+        "Extraction Confidence": "\u2705",
+        "Filename": "hdfc_bank.pdf"
+    },
+    {
+        "Bank": "HDFC Bank",
+        "Cardholder Name": null,
+        "Card Last 4 Digits": "3456",
+        "Billing Cycle": "01 Sep 2025 - 30 Sep 2025 Payment Due Date 15 Oct 2025",
+        "Payment Due Date": "2025-10-15",
+        "Total Amount Due": 42350.75,
+        "Extraction Confidence": "\u26a0\ufe0f 4/5 fields extracted",
+        "Filename": "HDFC_complex_statement.pdf"
+    },
+    {
+        "Bank": "HDFC Bank",
+        "Cardholder Name": null,
+        "Card Last 4 Digits": "3456",
+        "Billing Cycle": "01 Sep 2025 - 30 Sep 2025",
+        "Payment Due Date": "2025-10-15",
+        "Total Amount Due": 42350.75,
+        "Extraction Confidence": "\u26a0\ufe0f 4/5 fields extracted",
+        "Filename": "HDFC_realistic_statement.pdf"
+    },
+    {
+        "Bank": "ICICI Bank",
+        "Cardholder Name": "NITESH VYAS",
+        "Card Last 4 Digits": "1234",
+        "Billing Cycle": "01 Sep 2025 - 30 Sep 2025",
+        "Payment Due Date": "2025-10-20",
+        "Total Amount Due": 12345.67,
+        "Extraction Confidence": "\u2705",
+        "Filename": "icici_bank.pdf"
+    },
+    {
+        "Bank": "ICICI Bank",
+        "Cardholder Name": null,
+        "Card Last 4 Digits": "2345",
+        "Billing Cycle": "01 Sep 2025 - 30 Sep 2025 Payment Due Date 20 Oct 2025",
+        "Payment Due Date": "2025-10-20",
+        "Total Amount Due": 89999.5,
+        "Extraction Confidence": "\u26a0\ufe0f 4/5 fields extracted",
+        "Filename": "ICICI_complex_statement.pdf"
+    },
+    {
+        "Bank": "ICICI Bank",
+        "Cardholder Name": null,
+        "Card Last 4 Digits": "2345",
+        "Billing Cycle": "01 Sep 2025 - 30 Sep 2025",
+        "Payment Due Date": "2025-10-20",
+        "Total Amount Due": 89999.5,
+        "Extraction Confidence": "\u26a0\ufe0f 4/5 fields extracted",
+        "Filename": "ICICI_realistic_statement.pdf"
+    },
+    {
+        "Bank": "SBI Bank",
+        "Cardholder Name": "NITESH VYAS",
+        "Card Last 4 Digits": "1234",
+        "Billing Cycle": "01 Sep 2025 - 30 Sep 2025",
+        "Payment Due Date": "2025-10-20",
+        "Total Amount Due": 12345.67,
+        "Extraction Confidence": "\u2705",
+        "Filename": "sbi_card.pdf"
+    }
+]
